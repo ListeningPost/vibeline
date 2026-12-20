@@ -2,7 +2,7 @@ name: vibeline
 version: 0.2.0
 description: "Show agent work as rails in the TUI, web and CLI. One lane per agent, tool calls and results as marks. /rails and hermes vibeline."
 author: ListeningPost
-license: MIT
+license: LicenseRef-MITNC-1.0
 manifest_version: 2
 requires_hermes: ">=0.22.0"
 api_version: 1

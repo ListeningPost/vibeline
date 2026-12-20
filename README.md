@@ -271,4 +271,4 @@ examples/     sample trace.db          sketches/   design mockups, not shipped t
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Copyright (c) 2026 ListeningPost.
+MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE). Copyright (c) 2026 ListeningPost.
